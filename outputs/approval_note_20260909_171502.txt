@@ -1,8 +1,0 @@
-Approval Note — can you draft me a .docx file that talks about different types of pipes used in 
-Company: N/A
-Reviewer: N/A
-Department: N/A
-
-Findings:
-
-Recommendations:

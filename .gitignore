@@ -26,13 +26,20 @@ frontend/build/
 
 # Database & Generated data
 data/chroma_db/
+data/kuzu_store/
+*.ses
+.pytest_cache/
 
 # Output files
-outputs/*.docx
-outputs/*.xlsx
-outputs/*.txt
-outputs/*.pdf
+outputs/*
 !outputs/.gitkeep
+artifact_factory/output/
+
+# Uploaded files and scratch work
+uploads/*
+!uploads/.gitkeep
+scratch/
+extracted_assets/
 
 # OS / IDE
 .DS_Store
