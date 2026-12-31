@@ -59,7 +59,7 @@ Then open http://localhost:3000.
 ## Tests
 
 ```bash
-python -m pytest tests
+python -m pytest tests -o asyncio_mode=auto
 ```
 
 Some tests need Ollama running with the models above.
