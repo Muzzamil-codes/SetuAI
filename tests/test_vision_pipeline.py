@@ -11,11 +11,7 @@ from tools.vision_tool import run as run_vision_tool
 from orchestrator.agent_graph.subgraphs.vision_graph import run_vision_graph
 from orchestrator.agent_graph.manager import run_manager_agent
 
-_CANDIDATE_IMAGES = [
-    "/Users/nafey/.gemini/antigravity/brain/3dc5a401-aec3-4b44-8022-aee67aca295b/.user_uploaded/media_1788985710070.png",
-    os.path.join(PROJECT_ROOT, "uploads", "Screenshot 2026-09-09 at 7.53.16 PM.png"),
-]
-TEST_IMAGE = next((p for p in _CANDIDATE_IMAGES if os.path.exists(p)), _CANDIDATE_IMAGES[0])
+TEST_IMAGE = os.path.join(PROJECT_ROOT, "tests", "fixtures", "pipeline_diagram.png")
 
 
 @pytest.mark.asyncio
